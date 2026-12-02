@@ -7,9 +7,9 @@
 
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-4%2C988%20hrs%2052%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-4%2C989%20hrs%2042%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-104%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-105%20hrs%203%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Visualizac%C3%B5es%20do%20perfil-0-blue?style=flat)
 
@@ -54,40 +54,39 @@ Domingo                  736 commits         ███░░░░░░░░�
 🕑︎ Fuso horário: America/Sao_Paulo
 
 💬 Linguagens de programação: 
-HTML                     3 hrs 19 mins       ████████████░░░░░░░░░░░░░   49.78 % 
-Other                    1 hr 28 mins        █████░░░░░░░░░░░░░░░░░░░░   21.94 % 
-Python                   1 hr 7 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.83 % 
-JavaScript               26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.68 % 
-JSON                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+HTML                     2 hrs 12 mins       ██████████░░░░░░░░░░░░░░░   39.33 % 
+Other                    1 hr 30 mins        ███████░░░░░░░░░░░░░░░░░░   26.82 % 
+Python                   1 hr 19 mins        ██████░░░░░░░░░░░░░░░░░░░   23.64 % 
+JavaScript               34 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
 
 🔥 Editores: 
-Antigravity CLI          4 hrs 12 mins       ████████████████░░░░░░░░░   62.93 % 
-Antigravity IDE          1 hr 27 mins        █████░░░░░░░░░░░░░░░░░░░░   21.82 % 
-Antigravity Desktop      1 hr 1 min          ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
+Antigravity CLI          2 hrs 56 mins       █████████████░░░░░░░░░░░░   52.49 % 
+Antigravity Desktop      1 hr 41 mins        ████████░░░░░░░░░░░░░░░░░   30.22 % 
+Antigravity IDE          58 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.29 % 
 
 💻 Sistema operacional: 
-Mac                      6 hrs 41 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 35 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 31 mins (97.58%)
+⏱ AI Coding Time: 5 hrs 28 mins (97.8%)
 
-✍️ 0 lines written by AI, 34 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 20 lines written by hand (0.0% AI-written)
 
-🔤 766,454 Input Tokens, 46,563 Output Tokens
+🔤 868,070 Input Tokens, 54,100 Output Tokens
 
-💵 $2.57 Estimated AI Cost This Week
+💵 $3.00 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 526 AI Prompts
+🧠 16 AI Sessions, 450 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 78 characters per prompt
-🔁 Iterative Prompter — average 38 prompts per session
+📝 Concise Prompter — average 77 characters per prompt
+🔁 Iterative Prompter — average 28 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -104,5 +103,5 @@ Go Template              1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 03:54:43 UTC
+ Last Updated on 02/12/2026 03:51:57 UTC
 <!--END_SECTION:waka-->
