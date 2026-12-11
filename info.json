@@ -4,5 +4,19 @@
   "twitter": "https://twitter.com/ribeiroevandro",
   "instagram": "https://instagram.com/ribeiroevandro",
   "linkedin": "https://linkedin.com/in/ribeiroevandro",
-  "company": []
+  "company": [
+    {
+      "name": "ChatGuru",
+      "position": "Frontend Engineer",
+      "website": "https://chatguru.com.br",
+      "social": {
+        "github": "https://github.com/org-chatguru",
+        "linkedin": "https://www.linkedin.com/company/chatguru",
+        "facebook": "https://www.facebook.com/chatguruoficial",
+        "instagram": "https://www.instagram.com/chatguruoficial",
+        "tiktok": "https://www.tiktok.com/@chatguruoficial",
+        "youtube": "https://www.youtube.com/@ChatGuru"
+      }
+    }
+  ]
 }
