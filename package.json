@@ -5,7 +5,7 @@
   "main": "./info.json",
   "private": false,
   "bin": {
-    "ribeiroevandro": "./ribeiroevandro.js"
+    "ribeiroevandro": "ribeiroevandro.js"
   },
   "keywords": [
     "person",
