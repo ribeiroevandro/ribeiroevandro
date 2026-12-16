@@ -27,70 +27,6 @@
  > 
 > 🔑 169 Repositórios Privados 
  > 
-**Eu sou noturno 🦉** 
-
-```text
-🌞 Manhã                  850 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
-🌆 Tarde                  1344 commits        ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
-🌃 Noite                  1632 commits        ████████░░░░░░░░░░░░░░░░░   30.24 % 
-🌙 Madrugada              1571 commits        ███████░░░░░░░░░░░░░░░░░░   29.11 % 
-```
-📅 **Sou mais produtivo em Sexta-Feira** 
-
-```text
-Segunda-Feira            695 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
-Terça-Feira              909 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
-Quarta-Feira             856 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.86 % 
-Quinta-Feira             626 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
-Sexta-Feira              948 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
-Sábado                   627 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
-Domingo                  736 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
-```
-
-
-📊 **Esta semana eu gastei meu tempo em** 
-
-```text
-🕑︎ Fuso horário: America/Sao_Paulo
-
-💬 Linguagens de programação: 
-HTML                     2 hrs 40 mins       █████████████░░░░░░░░░░░░   53.05 % 
-Python                   1 hr 16 mins        ██████░░░░░░░░░░░░░░░░░░░   25.39 % 
-Other                    42 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
-Markdown                 10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
-CSS                      10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
-
-🔥 Editores: 
-Antigravity Desktop      3 hrs 18 mins       ████████████████░░░░░░░░░   65.79 % 
-Antigravity CLI          57 mins             █████░░░░░░░░░░░░░░░░░░░░   19.05 % 
-Antigravity IDE          45 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
-
-💻 Sistema operacional: 
-Mac                      5 hrs 1 min         █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 4 hrs 49 mins (96.03%)
-
-✍️ 0 lines written by AI, 16 lines written by hand (0.0% AI-written)
-
-🔤 86,206 Input Tokens, 2,243 Output Tokens
-
-💵 $0.29 Estimated AI Cost This Week
-
-🧠 17 AI Sessions, 265 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 79 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
-```
-
 **Eu geralmente programo em TypeScript** 
 
 ```text
@@ -104,5 +40,5 @@ Go Template              1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 03:50:05 UTC
+ Last Updated on 16/12/2026 03:43:12 UTC
 <!--END_SECTION:waka-->
