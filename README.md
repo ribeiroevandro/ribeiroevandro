@@ -11,7 +11,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-113%20hrs%209%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Visualizac%C3%B5es%20do%20perfil-7-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Visualizac%C3%B5es%20do%20perfil-9-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/Desde%20o%20Hello%20World%20eu%20escrevi-6.24%20million%20linhas%20de%20c%C3%B3digo-blue?style=flat)
 
@@ -27,6 +27,65 @@
  > 
 > 🔑 169 Repositórios Privados 
  > 
+**Eu sou noturno 🦉** 
+
+```text
+🌞 Manhã                  850 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.75 % 
+🌆 Tarde                  1344 commits        ██████░░░░░░░░░░░░░░░░░░░   24.90 % 
+🌃 Noite                  1632 commits        ████████░░░░░░░░░░░░░░░░░   30.24 % 
+🌙 Madrugada              1571 commits        ███████░░░░░░░░░░░░░░░░░░   29.11 % 
+```
+📅 **Sou mais produtivo em Sexta-Feira** 
+
+```text
+Segunda-Feira            695 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
+Terça-Feira              909 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
+Quarta-Feira             856 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.86 % 
+Quinta-Feira             626 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
+Sexta-Feira              948 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.57 % 
+Sábado                   627 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+Domingo                  736 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
+```
+
+
+📊 **Esta semana eu gastei meu tempo em** 
+
+```text
+🕑︎ Fuso horário: America/Sao_Paulo
+
+💬 Linguagens de programação: 
+Other                    6 mins              █████████████████████░░░░   82.04 % 
+HTML                     1 min               ████░░░░░░░░░░░░░░░░░░░░░   16.17 % 
+CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+
+🔥 Editores: 
+Antigravity Desktop      6 mins              █████████████████████░░░░   82.04 % 
+Antigravity IDE          1 min               ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
+
+💻 Sistema operacional: 
+Mac                      8 mins              █████████████████████████   100.00 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 8 mins (100.0%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 0 Input Tokens, 0 Output Tokens
+
+💵 $0.00 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 8 AI Prompts
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 48 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
+```
+
 **Eu geralmente programo em TypeScript** 
 
 ```text
@@ -40,5 +99,5 @@ Go Template              1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 16/12/2026 03:43:12 UTC
+ Last Updated on 17/12/2026 03:42:18 UTC
 <!--END_SECTION:waka-->
