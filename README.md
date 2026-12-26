@@ -54,25 +54,25 @@ Domingo                  736 commits         ███░░░░░░░░�
 🕑︎ Fuso horário: America/Sao_Paulo
 
 💬 Linguagens de programação: 
-Markdown                 58 mins             ██████░░░░░░░░░░░░░░░░░░░   24.92 % 
-Python                   50 mins             █████░░░░░░░░░░░░░░░░░░░░   21.69 % 
-INI                      34 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-Other                    30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
-HTML                     26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+Python                   50 mins             ██████░░░░░░░░░░░░░░░░░░░   23.39 % 
+Markdown                 41 mins             █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
+INI                      34 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.88 % 
+Other                    30 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.11 % 
+HTML                     26 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
 
 🔥 Editores: 
-Antigravity Desktop      2 hrs 5 mins        █████████████░░░░░░░░░░░░   53.26 % 
-Antigravity IDE          1 hr 49 mins        ████████████░░░░░░░░░░░░░   46.73 % 
+Antigravity Desktop      2 hrs 3 mins        ██████████████░░░░░░░░░░░   56.83 % 
+Antigravity IDE          1 hr 34 mins        ███████████░░░░░░░░░░░░░░   43.17 % 
 Antigravity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 💻 Sistema operacional: 
-Mac                      3 hrs 55 mins       █████████████████████████   100.00 % 
+Mac                      3 hrs 37 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 16 mins (83.7%)
+⏱ AI Coding Time: 2 hrs 59 mins (82.42%)
 
 ✍️ 0 lines written by AI, 6 lines written by hand (0.0% AI-written)
 
@@ -80,14 +80,14 @@ Mac                      3 hrs 55 mins       ███████████�
 
 💵 $2.54 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 156 AI Prompts
+🧠 7 AI Sessions, 150 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 133 characters per prompt
-🔁 Iterative Prompter — average 20 prompts per session
+📝 Concise Prompter — average 135 characters per prompt
+🔁 Iterative Prompter — average 21 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -104,5 +104,5 @@ Go Template              1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 03:44:11 UTC
+ Last Updated on 26/12/2026 03:43:00 UTC
 <!--END_SECTION:waka-->
